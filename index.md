@@ -10,7 +10,7 @@ title: Daolane — Privacy Policy
 
 ### Chính sách riêng tư — Tiên Lộ Vô Tận (Daolane: Taskbar Cultivation)
 
-Cập nhật lần cuối: **14/12/2026**
+Cập nhật lần cuối: **22/12/2026**
 
 Tiên Lộ Vô Tận do **RickBe**, nhà phát triển độc lập, làm. RickBe là bên giữ dữ liệu nói ở đây. Liên hệ: **daolane.support@gmail.com**. Văn bản này áp dụng cho game, các bản thử và máy chủ của game.
 
@@ -29,16 +29,17 @@ Khi bạn chơi, game gửi dữ liệu lên máy chủ. Máy chủ lưu:
 - **Tiến trình:** nhân vật (tên bạn đặt, giới tính, cảnh giới, giờ chơi), đồ, linh thạch, kỹ năng, bộ build, chiến thuật, trang trí, thành tựu, danh hiệu.
 - **Sổ chiến công và sổ giao dịch:** bạn hạ quái gì, lúc nào, nhận gì, dùng gì.
 - **PvP (Đăng Tiên Tháp, Thiên Kiêu Hội):** bản sao build, đội và tên đội, đăng ký giải, kết quả trận, bản xem lại trận, tầng tháp, thứ hạng, thư trong game.
-- **Tương tác giữa người chơi:** tin tuyển đội bạn đăng (nơi, khoảng cảnh giới, số người cần, mã nếu có) và ai đã ứng; yêu cầu Tìm Đồ bạn đăng cùng các giao dịch mua bán (món đồ, giá, người kia, giờ); giá bạn trả ở sàn đấu giá; danh sách bạn và người bạn chặn; hòm chờ nhận (đồ, linh thạch đang chờ bạn); tin Thiên Cơ về bạn (mốc đột phá, thắng PvP).
+- **Tương tác giữa người chơi:** tin tuyển đội bạn đăng (nơi, khoảng cảnh giới, số người cần, mã nếu có) và ai đã ứng; yêu cầu Tìm Đồ bạn đăng cùng các giao dịch mua bán (món đồ, giá, người kia, giờ); giá bạn trả ở sàn đấu giá; danh sách bạn và người bạn chặn; hòm chờ nhận (đồ, linh thạch đang chờ bạn); tin Thiên Cơ về bạn (mốc đột phá, thắng PvP); đội cố định, lời mời vào đội và sổ Từng Gặp: mỗi lần bạn cùng một lượt bí cảnh đội với người khác, máy chủ ghi họ vào sổ của bạn (và bạn vào sổ của họ), gồm tên nhân vật, giờ gặp, số lần gặp, gặp qua đội cố định hay do máy ghép, kèm Steam ID của họ để bạn kết bạn được. Người từng gặp có thể là người chỉ vào lượt đó bằng bản sao (bóng) lúc họ không online.
 - **Tông Môn:** tông, chức, ghế, lượt thách của bạn và bản sao build. Người chơi khác thấy tên nhân vật, cảnh giới, Lưu Phái và hạng ghế, và có thể đấu với bản sao đó.
 - **Dấu nghi gian lận:** khi sổ chiến công vượt mức có thể xảy ra, hệ thống cắt phần dư và ghi 1 dấu.
+- **Giờ vào và giờ ra:** mỗi lần chơi, máy chủ ghi giờ vào, giờ ra, thời gian mất mạng và cách bạn rời đi, gắn với Steam ID.
 - **Kỹ thuật:** địa chỉ IP, giờ kết nối, lỗi. Nhật ký này không ghi Steam ID.
 
 Vé đăng nhập của Steam chỉ dùng để kiểm, kiểm xong thì bỏ. Game không có chat gõ chữ: mọi tin giữa người chơi theo mẫu có sẵn. Chúng tôi không thu vị trí GPS, danh bạ, micro hay ảnh. Theo luật Việt Nam, sổ hoạt động trong game có thể được xếp là dữ liệu nhạy cảm; chúng tôi chỉ dùng nó cho các việc ở mục 3.
 
 **2. Gì nằm trên máy bạn**
 
-Cài đặt và nhật ký lỗi nằm trên máy bạn. Game đọc tên Steam và Steam ID từ Steam, và ghi chúng vào tệp nhật ký trên máy. Khi mất mạng, game giữ tạm sổ chiến công trên máy, tối đa 15 phút, rồi gửi khi nối lại. Phiếu báo lỗi chỉ lưu trên máy bạn; nó chỉ tới chúng tôi nếu bạn tự gửi. Save của bản thử cũ (trước khi có máy chủ) vẫn nằm trên máy; game không đọc và không gửi.
+Cài đặt và nhật ký lỗi nằm trên máy bạn. Game đọc tên Steam và Steam ID từ Steam, và ghi chúng vào tệp nhật ký trên máy. Khi mất mạng, game giữ tạm sổ chiến công trên máy, tối đa 15 phút, rồi gửi khi nối lại. Nếu lần trước game tắt bất thường (văng, đứng hình, bị đóng), lần đăng nhập sau game tự gửi cho chúng tôi một bản báo sự cố: phiên bản game, hệ điều hành, CPU, RAM, card màn hình và driver, cỡ màn hình, việc game đang làm và khoảng 80 dòng cuối của nhật ký lỗi. Bản này gắn với Steam ID của bạn, giữ 90 ngày, dùng để sửa lỗi. Phiếu báo lỗi khác chỉ tới chúng tôi nếu bạn tự gửi. Save của bản thử cũ (trước khi có máy chủ) vẫn nằm trên máy; game không đọc và không gửi.
 
 **3. Vì sao**
 
@@ -48,6 +49,7 @@ Cài đặt và nhật ký lỗi nằm trên máy bạn. Game đọc tên Steam 
 - Để chống gian lận: máy chủ soát sổ chiến công và build.
 - Để giữ máy chủ an toàn, sửa lỗi, trả đồ khi có lỗi.
 - Để cân bằng game: chúng tôi xem số liệu gộp, không nhắm vào từng người.
+- Để vận hành máy chủ: biết giờ nào đông, đường truyền có ổn không, người chơi có quay lại không.
 
 Chúng tôi không quảng cáo, không bán dữ liệu, không theo dõi bạn ngoài game. Hệ thống không tự khóa tài khoản. Người có 3 dấu chưa nhận thưởng chốt mùa cho tới khi người thật xem lại. Thấy sai thì viết thư cho chúng tôi.
 
@@ -58,16 +60,19 @@ Chúng tôi không quảng cáo, không bán dữ liệu, không theo dõi bạn
 - Bảng vinh danh: chỉ giữ 3 tuần gần nhất. Bạn xin xóa sớm hơn thì tên đổi thành "Ẩn danh".
 - Tin tuyển đội: hết hạn sau 24 giờ. Hòm chờ nhận: giữ 30 ngày, quá hạn thì bỏ. Tin Thiên Cơ: chỉ giữ 50 tin gần nhất. Danh sách bạn, yêu cầu Tìm Đồ còn mở: tới khi bạn gỡ, hủy hoặc xóa tài khoản. Giao dịch đã xong nằm trong sổ giao dịch (90 ngày).
 - Sổ chiến công: 7 ngày. Sổ giao dịch và dấu nghi gian lận: 90 ngày.
-- Nhật ký IP: 30 ngày. Bản sao lưu: 30 ngày.
+- Sổ giờ vào và giờ ra: 90 ngày. Bạn xóa tài khoản thì sổ của bạn xóa theo.
+- Báo sự cố: 90 ngày. Bạn xóa tài khoản thì báo sự cố của bạn xóa theo.
+- Sổ Từng Gặp: tối đa 100 người gần nhất, mỗi dòng 30 ngày. Bạn xóa từng dòng hoặc xóa hết ngay trong game. Bạn xóa tài khoản thì sổ của bạn bị xóa và tên bạn biến khỏi sổ của người khác. Đội cố định: tới khi bạn rời đội hoặc xóa tài khoản; lời mời vào đội: 3 ngày.
+- Nhật ký IP: 30 ngày. Bản sao lưu: 30 ngày, kể cả bản chép cất ngoài máy chủ (Google Drive riêng của chúng tôi). Khi tài khoản bị xóa, dữ liệu của bạn cũng bị gỡ khỏi bản sao lưu trên máy chủ. Riêng bản cất ngoài máy chủ thì còn tới khi hết hạn 30 ngày.
 - Thư bạn gửi tới email hỗ trợ: 3 tháng.
 - Tài khoản bị khóa vì gian lận: nếu xóa, chúng tôi vẫn giữ riêng Steam ID và lý do khóa 12 tháng.
 
 **5. Chia cho ai**
 
-- **Người chơi khác** thấy tên Steam, tên đội, build và trận đấu của bạn. Trong game họ còn thấy **tên nhân vật** của bạn, cảnh giới, và món đồ bạn đăng ở Tuyển Đội, Tìm Đồ, sàn đấu giá; tin Thiên Cơ về mốc đột phá, thắng PvP của bạn (không có ô giấu tên). Người bạn kết bạn thấy bạn trong danh sách bạn. **Steam ID của bạn không bao giờ được gửi cho người chơi khác.**
+- **Người chơi khác** thấy tên Steam, tên đội, build và trận đấu của bạn. Trong game họ còn thấy **tên nhân vật** của bạn, cảnh giới, và món đồ bạn đăng ở Tuyển Đội, Tìm Đồ, sàn đấu giá; tin Thiên Cơ về mốc đột phá, thắng PvP của bạn (không có ô giấu tên). Người bạn kết bạn thấy bạn trong danh sách bạn. Người từng cùng lượt bí cảnh đội với bạn thấy tên nhân vật của bạn và giờ gặp trong sổ Từng Gặp của họ 30 ngày, kể cả khi bạn không online lúc đó. Họ không thấy Steam ID của bạn. **Steam ID của bạn không bao giờ được gửi cho người chơi khác.**
 - **Discord** (nếu bạn tự dùng): trò chơi không gửi gì lên Discord và không đọc Discord. Bạn tự quyết có dán mã tuyển đội lên Discord hay không; Discord có chính sách riêng.
 - **Valve (Steam)**: máy chủ hỏi Steam để xác nhận tài khoản và gói DLC bạn có. Mua bán do Steam làm; chúng tôi không thấy thông tin thanh toán. Xem chính sách của Valve: https://store.steampowered.com/privacy_agreement/
-- **Nơi thuê máy chủ** (nếu có) và **Google** (hộp thư hỗ trợ) chứa dữ liệu thay chúng tôi.
+- **Nơi thuê máy chủ** (nếu có) và **Google** (hộp thư hỗ trợ, bản sao lưu cất ngoài máy chủ) chứa dữ liệu thay chúng tôi.
 - **Cloudflare** (chỉ trong thử kín bằng mã mời): chuyển dữ liệu giữa máy bạn và máy chủ. Xem mục 9.
 - Cơ quan nhà nước khi luật bắt buộc.
 
@@ -120,7 +125,7 @@ RickBe · daolane.support@gmail.com
 
 ### Privacy Policy — Daolane: Taskbar Cultivation
 
-Last updated: **14 December 2026**
+Last updated: **22 December 2026**
 
 Daolane: Taskbar Cultivation is made by **RickBe**, an independent developer. RickBe is the data controller for the data described here. Contact: **daolane.support@gmail.com**. This policy covers the game, its test versions and the game server.
 
@@ -139,16 +144,17 @@ When you play, the game sends data to our server. The server stores:
 - **Progress:** characters (the name you gave them, gender, realm, play time), gear, Spirit Stones, skills, build loadouts, tactics, cosmetics, achievements, titles.
 - **Battle ledger and transaction ledger:** which beasts you defeated, when, what you received and what you used.
 - **PvP (Ascension Tower, Prodigy Tournament):** a copy of your build, your team and team name, tournament sign-ups, battle results, battle replays, tower floor, rankings, in-game mail.
-- **Player-to-player features:** recruitment posts you create (place, realm range, slots needed, code if any) and who applied; Item Wanted requests you post and the trades made through them (item, price, the other player, time); your bids at the auction house; your friend list and block list; your claim box (items and Spirit Stones waiting for you); Heavenly Secrets news items about you (breakthroughs, PvP wins).
+- **Player-to-player features:** recruitment posts you create (place, realm range, slots needed, code if any) and who applied; Item Wanted requests you post and the trades made through them (item, price, the other player, time); your bids at the auction house; your friend list and block list; your claim box (items and Spirit Stones waiting for you); Heavenly Secrets news items about you (breakthroughs, PvP wins); fixed teams, team invitations and the Met Before list: each time you take part in the same team secret realm run as another player, the server records them in your list (and you in theirs), with character name, time met, number of times met, whether you met through a fixed team or the matchmaker, and their Steam ID so that you can add them as a friend. A player you have met may be someone who joined that run only as a copy of their character (a "shadow") while they were offline.
 - **Sect:** your sect, rank, seat, challenge attempts and a copy of your build. Other players see your character name, realm, School and seat ranking, and can fight that copy.
 - **Cheating flags:** when your battle ledger goes beyond what is possible, the system trims the excess and records one flag.
+- **Join and leave times:** for each play session the server records when you joined, when you left, time spent disconnected and how you left, linked to your Steam ID.
 - **Technical:** IP address, connection times, errors. This log does not contain your Steam ID.
 
 Your Steam login ticket is used only for checking and is then discarded. The game has no free-text chat: every message between players uses a fixed template. We do not collect GPS location, contacts, microphone or photos. Under Vietnamese law, the record of your in-game activity may be classed as sensitive data; we use it only for the purposes in section 3.
 
 **2. What stays on your computer**
 
-Settings and the error log stay on your computer. The game reads your Steam name and Steam ID from Steam and writes them to a local log file. If you lose connection, the game keeps your battle ledger on your computer for up to 15 minutes and sends it when you reconnect. The in-game bug report form saves only to your computer; it reaches us only if you send it yourself. Saves from old test versions (before the server existed) stay on your computer; the game does not read or send them.
+Settings and the error log stay on your computer. The game reads your Steam name and Steam ID from Steam and writes them to a local log file. If you lose connection, the game keeps your battle ledger on your computer for up to 15 minutes and sends it when you reconnect. If the game closed abnormally last time (crash, freeze, forced close), the next time you log in the game automatically sends us a crash report: game version, operating system, CPU, RAM, graphics card and driver, screen size, what the game was doing, and about the last 80 lines of the error log. This report is linked to your Steam ID, kept for 90 days, and used to fix bugs. Other bug reports reach us only if you send them yourself. Saves from old test versions (before the server existed) stay on your computer; the game does not read or send them.
 
 **3. Why**
 
@@ -158,6 +164,7 @@ Settings and the error log stay on your computer. The game reads your Steam name
 - To prevent cheating: the server checks battle ledgers and builds (legitimate interest).
 - To keep the server secure, fix errors and restore items after a fault (legitimate interest).
 - To balance the game: we look at combined figures, not at individuals (legitimate interest).
+- To run the server: to see busy hours, whether the connection is stable and whether players come back (legitimate interest).
 
 We show no ads, sell no data, and do not track you outside the game. The system never locks an account by itself. A player with 3 flags does not receive the season-end reward until a person has reviewed the case. If you think a flag is wrong, write to us.
 
@@ -168,16 +175,19 @@ We show no ads, sell no data, and do not track you outside the game. The system 
 - Hall of fame: only the 3 most recent weeks. If you ask for earlier deletion, your name becomes "Anonymous".
 - Recruitment posts: expire after 24 hours. Claim box: kept 30 days, then dropped. News feed: only the 50 most recent items. Friend list and open Item Wanted requests: until you remove or cancel them or delete your account. Completed trades stay in the transaction ledger (90 days).
 - Battle ledger: 7 days. Transaction ledger and cheating flags: 90 days.
-- IP logs: 30 days. Backups: 30 days.
+- Join and leave log: 90 days. Deleting your account also deletes your entries.
+- Crash reports: 90 days. If you delete your account, your crash reports are deleted too.
+- Met Before list: the 100 most recent people at most, each entry 30 days. You can delete single entries or the whole list in the game. If you delete your account, your list is deleted and your name disappears from other players' lists. Fixed team: until you leave the team or delete your account; team invitations: 3 days.
+- IP logs: 30 days. Backups: 30 days, including the copy kept off the server (our private Google Drive). When your account is deleted, your data is also removed from the backups on the server. Only the off-server copy keeps it until that copy expires after 30 days.
 - Emails you send to support: 3 months.
 - Accounts locked for cheating: if such an account is deleted, we still keep its Steam ID and the reason for 12 months.
 
 **5. Who we share it with**
 
-- **Other players** see your Steam name, team name, build and battles. In the game they also see your **character name**, your realm and the items you post in recruitment, Item Wanted and the auction house, as well as news items about your breakthroughs and PvP wins (there is no option to hide your name). Players you befriend see you in their friend list. **Your Steam ID is never sent to other players.**
+- **Other players** see your Steam name, team name, build and battles. In the game they also see your **character name**, your realm and the items you post in recruitment, Item Wanted and the auction house, as well as news items about your breakthroughs and PvP wins (there is no option to hide your name). Players you befriend see you in their friend list. Players who took part in the same team secret realm run as you see your character name and the time you met in their Met Before list for 30 days, even if you were offline at the time. They do not see your Steam ID. **Your Steam ID is never sent to other players.**
 - **Discord** (if you choose to use it): the game sends nothing to Discord and does not read it. It is your choice whether to paste a recruitment code there; Discord has its own policy.
 - **Valve (Steam)**: our server asks Steam to confirm your account and the DLC you own. Purchases are handled by Steam; we never see payment details. Valve's policy: https://store.steampowered.com/privacy_agreement/
-- **Our server host** (if any) and **Google** (support mailbox) store data on our behalf.
+- **Our server host** (if any) and **Google** (support mailbox, off-server backups) store data on our behalf.
 - **Cloudflare** (only during the invite-code closed test): carries data between your computer and the server. See section 9.
 - Authorities, when the law requires it.
 
@@ -230,7 +240,7 @@ RickBe · daolane.support@gmail.com
 
 ### 隐私政策 —— 仙路无尽（Daolane: Taskbar Cultivation）
 
-最后更新：**2026 年 12 月 14 日**
+最后更新：**2026 年 12 月 22 日**
 
 《仙路无尽》由独立开发者 **RickBe** 制作。RickBe 是本政策所述数据的处理者。联系方式：**daolane.support@gmail.com**。本政策适用于本游戏、各测试版本及游戏服务器。
 
@@ -249,16 +259,17 @@ RickBe · daolane.support@gmail.com
 - **进度：**角色（您起的名字、性别、境界、游戏时长）、装备、灵石、技能、配装方案、战术、装扮、成就、称号。
 - **战功账本与交易账本：**您击败了什么妖兽、何时击败、获得了什么、使用了什么。
 - **PvP（登仙塔、天骄会）：**您的配置副本、队伍及队名、赛事报名、对战结果、对战回放、塔层、排名、游戏内邮件。
-- **玩家互动：**您发布的组队招募（地点、境界范围、所需人数、口令（如有））及应征者；您发布的求购请求及通过它达成的交易（物品、价格、对方、时间）；您在拍卖行的出价；好友列表和屏蔽列表；待领取箱（等您领取的物品和灵石）；与您有关的天机传闻（突破、PvP 获胜）。
+- **玩家互动：**您发布的组队招募（地点、境界范围、所需人数、口令（如有））及应征者；您发布的求购请求及通过它达成的交易（物品、价格、对方、时间）；您在拍卖行的出价；好友列表和屏蔽列表；待领取箱（等您领取的物品和灵石）；与您有关的天机传闻（突破、PvP 获胜）；固定队伍、组队邀请和“曾遇过”名册：每当您与其他玩家同一轮组队秘境，服务器会把对方记入您的名册（并把您记入对方的名册），内容包括角色名、相遇时间、相遇次数、通过固定队伍还是系统匹配相遇，以及对方的 Steam ID，以便您添加好友。曾遇过的人可能是在对方不在线时，仅以角色分身参加该轮的玩家。
 - **宗门：**您的宗门、职位、席位、挑战次数，以及您的配置副本。其他玩家可以看到您的角色名、境界、流派和席位排名，并可与该副本对战。
 - **作弊嫌疑标记：**当战功账本超出可能范围时，系统会削减多出的部分并记录一个标记。
+- **进出时间：**每次游玩，服务器记录您的进入时间、离开时间、掉线时长和离开方式，并与 Steam ID 关联。
 - **技术信息：**IP 地址、连接时间、错误。该日志不包含您的 Steam ID。
 
 Steam 登录凭证仅用于验证，验证后即丢弃。游戏没有自由输入的聊天：玩家之间的所有消息都使用固定模板。我们不收集 GPS 位置、通讯录、麦克风或照片。根据越南法律，游戏内的活动记录可能被归为敏感数据；我们仅将其用于第 3 条所列目的。
 
 **2. 哪些留在您的电脑上**
 
-设置与错误日志保存在您的电脑上。游戏会从 Steam 读取 Steam 名称和 Steam ID，并写入本地日志文件。断网时，游戏会在您的电脑上暂存战功账本，最长 15 分钟，重新连接后发送。游戏内的问题反馈只保存在您的电脑上，只有您自己发送时我们才会收到。旧测试版（服务器上线之前）的存档仍留在您的电脑上，游戏不会读取，也不会发送。
+设置与错误日志保存在您的电脑上。游戏会从 Steam 读取 Steam 名称和 Steam ID，并写入本地日志文件。断网时，游戏会在您的电脑上暂存战功账本，最长 15 分钟，重新连接后发送。如果上一次游戏异常关闭（崩溃、卡死、被强制关闭），下次登录时游戏会自动向我们发送一份崩溃报告：游戏版本、操作系统、CPU、内存、显卡及驱动、屏幕尺寸、游戏当时正在做的事，以及错误日志的最后约 80 行。该报告与您的 Steam ID 关联，保存 90 天，用于修复错误。其他问题反馈只有您自己发送时我们才会收到。旧测试版（服务器上线之前）的存档仍留在您的电脑上，游戏不会读取，也不会发送。
 
 **3. 为什么**
 
@@ -268,6 +279,7 @@ Steam 登录凭证仅用于验证，验证后即丢弃。游戏没有自由输�
 - 防止作弊：服务器核查战功账本与配置。
 - 保障服务器安全、修复错误、故障后补还物品。
 - 平衡游戏：我们只查看汇总数据，不针对个人。
+- 运营服务器：了解高峰时段、网络是否稳定、玩家是否回访。
 
 我们不投放广告，不出售数据，不在游戏之外追踪您。系统不会自动封禁账号。有 3 个标记的玩家，在人工复核之前暂不发放赛季结算奖励。如认为标记有误，请来信。
 
@@ -278,16 +290,19 @@ Steam 登录凭证仅用于验证，验证后即丢弃。游戏没有自由输�
 - 荣誉榜：只保留最近 3 周。如您要求提前删除，名称改为“匿名”。
 - 组队招募：24 小时后失效。待领取箱：保留 30 天，过期丢弃。传闻列表：只保留最近 50 条。好友列表和未结束的求购请求：保留至您移除、取消或删除账号。已完成的交易记入交易账本（90 天）。
 - 战功账本：7 天。交易账本与作弊嫌疑标记：90 天。
-- IP 日志：30 天。备份：30 天。
+- 进出时间记录：90 天。删除账号时一并删除。
+- 崩溃报告：90 天。删除账号时，您的崩溃报告一并删除。
+- “曾遇过”名册：最多保留最近 100 人，每条 30 天。您可以在游戏中删除单条或清空全部。删除账号时，您的名册被删除，您的名字也会从其他玩家的名册中消失。固定队伍：保留至您退出队伍或删除账号；组队邀请：3 天。
+- IP 日志：30 天。备份：30 天，包括存放在服务器之外的副本（我们私有的 Google Drive）。账号删除时，服务器上备份中的您的数据也会一并清除。只有服务器之外的副本会保留至其 30 天到期。
 - 您发给客服邮箱的邮件：3 个月。
 - 因作弊被封禁的账号：即使删除，我们仍会单独保留其 Steam ID 与封禁原因 12 个月。
 
 **5. 与谁共享**
 
-- **其他玩家**可以看到您的 Steam 名称、队伍名称、配置和对战。在游戏中，他们还能看到您的**角色名**、境界，以及您在组队招募、求购和拍卖行发布的物品，以及与您的突破和 PvP 获胜有关的传闻（没有隐藏名字的选项）。与您互为好友的玩家会在好友列表中看到您。**您的 Steam ID 绝不会发送给其他玩家。**
+- **其他玩家**可以看到您的 Steam 名称、队伍名称、配置和对战。在游戏中，他们还能看到您的**角色名**、境界，以及您在组队招募、求购和拍卖行发布的物品，以及与您的突破和 PvP 获胜有关的传闻（没有隐藏名字的选项）。与您互为好友的玩家会在好友列表中看到您。与您同一轮组队秘境的玩家，会在其“曾遇过”名册中看到您的角色名和相遇时间，保留 30 天，即使当时您不在线。他们看不到您的 Steam ID。**您的 Steam ID 绝不会发送给其他玩家。**
 - **Discord**（如您自行使用）：游戏不会向 Discord 发送任何内容，也不读取 Discord。是否在那里贴出组队口令由您自己决定；Discord 有其自己的政策。
 - **Valve（Steam）**：服务器向 Steam 确认您的账号和已拥有的 DLC。购买由 Steam 处理，我们看不到任何支付信息。Valve 隐私政策：https://store.steampowered.com/privacy_agreement/
-- **服务器托管商**（如有）和 **Google**（客服邮箱）代我们存储数据。
+- **服务器托管商**（如有）和 **Google**（客服邮箱、服务器外备份）代我们存储数据。
 - **Cloudflare**（仅限邀请码封闭测试期间）：在您的电脑与服务器之间传输数据。见第 9 条。
 - 法律要求时提供给有关机关。
 
